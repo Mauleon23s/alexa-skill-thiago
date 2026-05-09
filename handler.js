@@ -47,14 +47,22 @@ async function handleQuery(intent) {
   let query = '';
 
   if (intent.slots && intent.slots.query && intent.slots.query.value) {
-    query = intent.slots.query.value;
+    query = intent.slots.query.value.trim();
   }
 
-  if (!query || query.trim() === '') {
-    return buildResponse(
-      'No entendí tu pregunta. Puedes preguntarme sobre tecnología, programación, o cualquier cosa. Intenta de nuevo.',
-      false
-    );
+  if (!query) {
+    // No se capturó texto en el slot — pedimos al LLM que pida clarificación
+    try {
+      const answer = await queryLLM(
+        'El usuario dijo algo pero no se entendió bien. Pídele amablemente que repita la pregunta de otra forma.'
+      );
+      return buildResponse(answer, false);
+    } catch {
+      return buildResponse(
+        'No te escuché bien. ¿Puedes repetirlo?',
+        false
+      );
+    }
   }
 
   console.log(`📝 Query: "${query}"`);
