@@ -1,0 +1,61 @@
+{
+  "manifest": {
+    "publishingInformation": {
+      "locales": {
+        "es-ES": {
+          "name": "Asistente Thiago",
+          "summary": "Asistente técnico experto en backend, sistemas y arquitectura.",
+          "description": "Pregúntale a Thiago sobre programación, servidores, Docker, bases de datos, y todo lo relacionado con tecnología. Un ingeniero de software senior listo para ayudarte.",
+          "examplePhrases": [
+            "Alexa, abre Asistente Thiago",
+            "Alexa, pregúntale a Thiago qué es Docker",
+            "Alexa, dile a Thiago que me explique las bases de datos"
+          ],
+          "keywords": ["tecnología", "programación", "backend", "sistemas", "docker"]
+        },
+        "es-MX": {
+          "name": "Asistente Thiago",
+          "summary": "Asistente técnico experto en backend, sistemas y arquitectura.",
+          "description": "Pregúntale a Thiago sobre programación, servidores, Docker, bases de datos, y todo lo relacionado con tecnología. Un ingeniero de software senior listo para ayudarte.",
+          "examplePhrases": [
+            "Alexa, abre Asistente Thiago",
+            "Alexa, pregúntale a Thiago qué es Docker",
+            "Alexa, dile a Thiago que me explique las bases de datos"
+          ],
+          "keywords": ["tecnología", "programación", "backend", "sistemas", "docker"]
+        }
+      },
+      "isAvailableWorldwide": true,
+      "testingInstructions": "Skill de prueba. Abrir y preguntar cualquier cosa.",
+      "category": "EDUCATION_AND_REFERENCE",
+      "distributionCountries": []
+    },
+    "apis": {
+      "custom": {
+        "endpoint": {
+          "uri": "https://TU-URL-DEPLOY/Alexa",
+          "sslCertificateType": "Wildcard"
+        }
+      }
+    },
+    "manifestVersion": "1.0",
+    "permissions": [],
+    "privacyAndCompliance": {
+      "allowsPurchases": false,
+      "usesPersonalInfo": false,
+      "isChildDirected": false,
+      "isExportCompliant": true,
+      "containsAds": false,
+      "locales": {
+        "es-ES": {
+          "privacyPolicyUrl": "https://TU-URL-POLITICA",
+          "termsOfUseUrl": "https://TU-URL-TERMINOS"
+        },
+        "es-MX": {
+          "privacyPolicyUrl": "https://TU-URL-POLITICA",
+          "termsOfUseUrl": "https://TU-URL-TERMINOS"
+        }
+      }
+    }
+  }
+}

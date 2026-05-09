@@ -1,0 +1,59 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "thiago assistant",
+      "intents": [
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": [
+            "what can you do",
+            "help",
+            "how do you work",
+            "what are you for"
+          ]
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": [
+            "goodbye",
+            "bye",
+            "see you later"
+          ]
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AskThiagoIntent",
+          "samples": [
+            "search for {query}",
+            "look up {query}",
+            "tell me about {query}",
+            "explain {query}",
+            "what is {query}",
+            "how does {query} work",
+            "I want to know about {query}",
+            "ask about {query}",
+            "research {query}",
+            "find information about {query}",
+            "I need to know about {query}",
+            "tell me",
+            "explain",
+            "search"
+          ],
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

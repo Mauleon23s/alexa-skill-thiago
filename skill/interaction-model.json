@@ -1,0 +1,65 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "asistente thiago",
+      "intents": [
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": [
+            "qué puedes hacer",
+            "ayuda",
+            "cómo funcionas",
+            "para qué sirves",
+            "dime qué sabes hacer"
+          ]
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": [
+            "chao",
+            "adiós",
+            "hasta luego",
+            "nos vemos"
+          ]
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AskThiagoIntent",
+          "samples": [
+            "buscar {query}",
+            "consultar sobre {query}",
+            "quiero saber sobre {query}",
+            "explicar {query}",
+            "investigar sobre {query}",
+            "qué es {query}",
+            "cómo funciona {query}",
+            "cuéntame sobre {query}",
+            "dime sobre {query}",
+            "preguntar sobre {query}",
+            "necesito saber sobre {query}",
+            "tengo una duda sobre {query}",
+            "consulta sobre {query}",
+            "busca información sobre {query}",
+            "quiero saber",
+            "dime",
+            "explícame",
+            "investiga"
+          ],
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
